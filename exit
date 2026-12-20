@@ -1,0 +1,66 @@
+[33mecc549a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Add README with architecture diagram
+ README.md | 103 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m[31m-[m
+ 1 file changed, 102 insertions(+), 1 deletion(-)
+[33m021787a[m Update lab notes through RBAC phase
+ docs/lab-notes.md                                  | 260 [32m+++++++++[m[31m------------[m
+ ...er-gg-it.png => 05-azure-rbac-reader-gg-it.png} | Bin
+ ....png => 05-entra-helpdesk-admin-assignment.png} | Bin
+ ...o-access.png => 05-no-assignment-no-access.png} | Bin
+ ...p.png => 05-reader-can-open-resource-group.png} | Bin
+ 5 files changed, 113 insertions(+), 147 deletions(-)
+[33m5634f88[m Add Phase 5-6 RBAC lab notes and screenshots
+ docs/lab-notes.md                                  |   8 [32m+++++++[m[31m-[m
+ screenshots/06-azure-rbac-reader-gg-it.png         | Bin [31m0[m -> [32m69523[m bytes
+ screenshots/06-entra-helpdesk-admin-assignment.png | Bin [31m0[m -> [32m34189[m bytes
+ screenshots/06-no-assignment-no-access.png         | Bin [31m0[m -> [32m108407[m bytes
+ screenshots/06-reader-can-open-resource-group.png  | Bin [31m0[m -> [32m73512[m bytes
+ 5 files changed, 7 insertions(+), 1 deletion(-)
+[33m5d44248[m Add Phase 4 MFA notes and screenshots
+ docs/lab-notes.md                        |   7 [32m+++++++[m
+ screenshots/04-mfa-finance-user-totp.png | Bin [31m0[m -> [32m38672[m bytes
+ screenshots/04-mfa-it-user-lnasser.png   | Bin [31m0[m -> [32m55405[m bytes
+ screenshots/04-mfa-it-user-passkey.png   | Bin [31m0[m -> [32m46941[m bytes
+ 4 files changed, 7 insertions(+)
+[33m8529d40[m Add Day 2 Lab Notes
+ docs/lab-notes.md | 202 [32m++++++++++++++++++++++++++++++++++++++++++++++[m[31m--------[m
+ 1 file changed, 172 insertions(+), 30 deletions(-)
+[33m60b5803[m Add Phase 1-3 lab notes and screenshots
+ docs/lab-notes.md                                  |  30 [32m+++++++++++++++++++++[m
+ screenshots/03-entra-connect-config-complete.webp  | Bin [31m0[m -> [32m51536[m bytes
+ screenshots/03-entra-users-synced.webp             | Bin [31m0[m -> [32m44228[m bytes
+ screenshots/03-sync-service-manager-operations.png | Bin [31m0[m -> [32m81177[m bytes
+ 4 files changed, 30 insertions(+)
+[33m3748ebf[m Add files via upload
+ scripts/New-LabUsers.ps1 | 34 [32m++++++++++++++++++++++++++++++++++[m
+ scripts/users.csv        | 13 [32m+++++++++++++[m
+ 2 files changed, 47 insertions(+)
+[33mfdab7a4[m Create .gitignore
+ .gitignore | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[33m607c094[m Add .gitkeep to scripts directory
+ scripts/{test => .gitkeep} | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+[33m1979aa0[m Rename test to .gitkeep
+ screenshots/{test => .gitkeep} | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+[33mf145b26[m Rename test to .gitkeep
+ docs/{test => .gitkeep} | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+[33m911f228[m Create test
+ screenshots/test | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[33mc90d320[m Create test
+ docs/test | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[33m5d90d0f[m Create test
+ scripts/test | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[33mf854a7d[m Delete scripts
+ scripts | 1 [31m-[m
+ 1 file changed, 1 deletion(-)
+[33m0903490[m Create scripts folder
+ scripts | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[33m7cce02c[m Initial commit
+ README.md | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
