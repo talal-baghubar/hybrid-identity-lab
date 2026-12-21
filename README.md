@@ -85,10 +85,6 @@ flowchart LR
 
 Screenshots are in [`screenshots/`](screenshots/) with tenant details redacted.
 
-![Entra Connect configuration complete](screenshots/03-entra-connect-config-complete.png)
-![Synced users in Entra](screenshots/03-entra-users-synced.png)
-![Reader assigned to the synced group](screenshots/05-azure-rbac-reader-gg-it.png)
-
 ## Repository layout
 
 ```
